@@ -10,8 +10,9 @@ no stale pixels in the margins.
 What the mod changes, measured frame by frame, is in
 [`docs/HOW-IT-WORKS.md`](docs/HOW-IT-WORKS.md).
 
-> **Where it was tested:** on Windows, and on an **Xbox Series X** in Developer Mode through the UWP
-> port of this game. A Series S has **never** been tried — nothing here has been measured on one.
+> **Where it was tested:** on Windows, and on an **Xbox Series X** and an **Xbox Series S** in Developer
+> Mode, through the UWP port of this game. On the Series S it has been played with a controller and it
+> runs well; nothing has been measured there.
 
 ## What it does
 

@@ -10,8 +10,9 @@ los bordes**: sin estirar la imagen, sin tiras repetidas y sin píxeles viejos e
 Lo que cambia el mod, medido cuadro a cuadro, está en
 [`docs/HOW-IT-WORKS.es.md`](docs/HOW-IT-WORKS.es.md) (en inglés).
 
-> **Dónde se probó:** en Windows y en una **Xbox Series X** en modo desarrollador, a través del port
-> UWP de este juego. En una Series S **nunca** se ha probado: nada de aquí se ha medido en una.
+> **Dónde se probó:** en Windows, y en una **Xbox Series X** y una **Xbox Series S** en modo
+> desarrollador, a través del port UWP de este juego. En la Series S se ha jugado con mando y va bien;
+> allí no se ha medido nada.
 
 ## Qué hace
 
