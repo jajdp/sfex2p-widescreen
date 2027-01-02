@@ -100,3 +100,5 @@ executable, so it travels inside it. Installing a new package version is what up
 | The feature does not appear in the launcher | The package was not staged next to the executable. Check the post-build step, and that `mods/packages/sfex2p.widescreen/1.0.0/manifest.toml` exists. |
 | 16:9, but the margins show repeated strips | The backdrop widen is not active: the plugin's GPU-DMA allocation did not land where the patched instruction expects, or the game build is not `SLUS-01105`. The mod falls back to 17 columns on purpose rather than drawing garbage. |
 | Launcher refuses to start the game | Two features claiming the same plugin id, usually a leftover copy of an older package. Keep one `sfex2p.widescreen` package only. |
+
+If what happens to you is not in the table, [tell us](../README.md#something-fails).

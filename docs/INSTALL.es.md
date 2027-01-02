@@ -103,3 +103,5 @@ así que viaja dentro de él. Para actualizar el mod se instala una versión nue
 | La opción no aparece en el lanzador | El paquete no quedó junto al ejecutable. Mira el paso posterior a la compilación y que exista `mods/packages/sfex2p.widescreen/1.0.0/manifest.toml`. |
 | Sale el 16:9, pero los márgenes repiten tiras | El ensanche del fondo no está activo: la reserva de memoria GPU-DMA del plugin no cayó donde apunta la instrucción parcheada, o el juego no es `SLUS-01105`. El mod se queda en 17 columnas a propósito, antes que dibujar basura. |
 | El lanzador no deja arrancar el juego | Dos funciones reclamando el mismo id de plugin, casi siempre una copia vieja del paquete. Deja un solo paquete `sfex2p.widescreen`. |
+
+Si lo que te pasa no está en la tabla, [avísanos](../README.es.md#algo-falla).

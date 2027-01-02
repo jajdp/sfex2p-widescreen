@@ -5,7 +5,7 @@ Un mod de pantalla ancha para la recompilación estática
 `SLUS-01105`). Las peleas llenan la pantalla ancha **dibujando el fondo del escenario hasta
 los bordes**: sin estirar la imagen, sin tiras repetidas y sin píxeles viejos en los márgenes.
 
-*(English: [README.md](README.md))*
+*(English: [README.md](README.md))* · **[¿Algo falla?](#algo-falla)**
 
 Lo que cambia el mod, medido cuadro a cuadro, está en
 [`docs/HOW-IT-WORKS.es.md`](docs/HOW-IT-WORKS.es.md) (en inglés).
@@ -96,6 +96,16 @@ completo desde el primer cuadro de la demo de atracción y ninguna costura en lo
 Comprobado además desde cero el 2026-10-08: el instalador aplicado sobre un árbol del juego
 recién clonado (exactamente los cinco cambios documentados y ninguno más), recompilado, y
 activo al arrancar: `psxrecomp: mod selected fixed display aspect 16:9`.
+
+## ¿Algo falla?
+
+**[Avísanos aquí](https://github.com/jajdp/sfex2p-widescreen/issues/new/choose)**, si algo sale estirado, cortado o fuera de su sitio. El
+formulario pide tu versión, dónde juegas, cómo se repite y **una prueba: una foto o un vídeo**. Sin ella solo podemos adivinar.
+
+- **Una foto** basta para casi todo. En Windows, con **Windows + Mayús + S**; en la consola, en su portal, **Media capture** →
+  **Capture Screenshot**.
+
+Si te va bien, también hay un formulario para decirlo: es lo que menos sabemos.
 
 ## Créditos y licencia
 

@@ -5,7 +5,7 @@ A real 16:9 mod for the [PSXRecomp](https://github.com/RetroPortingToolKit/psxre
 with **stage backdrop actually drawn out to the edges** — no stretching, no mirrored strips,
 no stale pixels in the margins.
 
-*(Español: [README.es.md](README.es.md))*
+*(Español: [README.es.md](README.es.md))* · **[Something fails?](#something-fails)**
 
 What the mod changes, measured frame by frame, is in
 [`docs/HOW-IT-WORKS.md`](docs/HOW-IT-WORKS.md).
@@ -96,6 +96,16 @@ backdrop from the first frame of the attract demo, no seams in the margins.
 Verified from scratch on 2026-10-08: installer applied to a freshly cloned game tree (exactly
 the five documented changes, nothing else), rebuilt, and active at boot —
 `psxrecomp: mod selected fixed display aspect 16:9`.
+
+## Something fails?
+
+**[Tell us here](https://github.com/jajdp/sfex2p-widescreen/issues/new/choose)**, if something is stretched, cut off or out of place. The
+form asks for your version, where you play, how to repeat it and **one proof: a picture or a video**. Without it we can only guess.
+
+- **A picture** is enough for almost everything. On Windows, **Windows + Shift + S**; on the console, in its portal, **Media capture** →
+  **Capture Screenshot**.
+
+If it works well for you, there is a form to say so too: it is what we know least about.
 
 ## Credits and license
 
